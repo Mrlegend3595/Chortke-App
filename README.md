@@ -23,14 +23,6 @@ Chortke یه اپلیکیشن موبایل برای ثبت و پیگیری طل�
 
 این پروژه در حال توسعه است و قابلیت‌های جدید به‌مرور اضافه می‌شوند.
 
-## نصب و اجرا
-
-```bash
-git clone https://github.com/Mrlegend3595/Chortke-App.git
-cd Chortke-App
-flutter pub get
-flutter run
-```
 
 ## نویسنده
 
